@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-card">
+        <h1>DevOps Pipeline Test</h1>
+        <p>Complete the profile to verify automation</p>
+        
+        <form id="testForm" onsubmit="handleForm(event)">
+            <div class="input-group">
+                <input type="text" id="name" placeholder="Full Name" required>
+            </div>
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Email Address" required>
+            </div>
+            <div class="input-group">
+                <input type="tel" id="phone" placeholder="Phone Number" required>
+            </div>
+            <div class="input-group">
+                <input type="text" id="company" placeholder="Company Name" required>
+            </div>
+            <div class="input-group">
+                <select id="role" required>
+                    <option value="" disabled selected>Select Your Role</option>
+                    <option value="DevOps Engineer">DevOps Engineer</option>
+                    <option value="Developer">Developer</option>
+                    <option value="QA Engineer">QA Engineer</option>
+                    <option value="Manager">Manager</option>
+                </select>
+            </div>
+            <button type="submit" id="submitBtn">Run Test</button>
+        </form>
+
+        <div id="status">Status: Waiting for input...</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
